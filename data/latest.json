@@ -1,17 +1,17 @@
 {
   "version": "2.3",
-  "generated_utc": "2026-12-02T15:43:20.938582+00:00",
-  "slate_date": "2026-12-02",
+  "generated_utc": "2026-12-03T16:45:17.221112+00:00",
+  "slate_date": "2026-12-03",
   "games": 0,
   "confirmed_lineups": 0,
   "statcast": false,
   "statcast_meta": {
     "window_days": 21,
     "recent_days": 7,
-    "start": "2026-11-12",
-    "end": "2026-12-02",
+    "start": "2026-11-13",
+    "end": "2026-12-03",
     "days_fetched": 0,
-    "days_cached": 21,
+    "days_cached": 20,
     "batters": 0,
     "pitchers": 0
   },
