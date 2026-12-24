@@ -1,6 +1,6 @@
 {
   "version": "2.3",
-  "generated_utc": "2026-12-24T20:07:29.765014+00:00",
+  "generated_utc": "2026-12-24T23:41:02.891850+00:00",
   "slate_date": "2026-12-24",
   "games": 0,
   "confirmed_lineups": 0,
@@ -11,7 +11,7 @@
     "start": "2026-12-04",
     "end": "2026-12-24",
     "days_fetched": 0,
-    "days_cached": 20,
+    "days_cached": 21,
     "batters": 0,
     "pitchers": 0
   },
